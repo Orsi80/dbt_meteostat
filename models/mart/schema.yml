@@ -1,5 +1,5 @@
 models:
-  - name: mart_selected_faa_stats_weather2
+  - name: mart_selected_faa_stats_weather
     columns:
       - name: faa
         data_tests:
