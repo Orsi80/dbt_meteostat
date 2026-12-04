@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: mart_sales_performance
+    description: "Monthly sales performance per product category (Northwind)"
+    columns:
+      - name: order_year
+        description: "Year of the order"
+        data_tests:
+          - not_null
+      - name: order_month
+        description: "Month of the order (1-12)"
+        data_tests:
+          - not_null
+      - name: category_name
+        description: "Product category"
+        data_tests:
+          - not_null
+      - name: total_revenue
+        description: "Sum of unit_price * quantity * (1 - discount)"
+        data_tests:
+          - not_null
+      - name: total_orders
+        description: "Number of distinct orders"
+      - name: avg_revenue_per_order
+        description: "total_revenue / total_orders"
